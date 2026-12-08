@@ -107,6 +107,7 @@ ChatRaw features a complete **plugin system** to extend functionality:
 - **Lightweight RAG Demo** — Knowledge base retrieval
 - **Bocha Search** — Web / AI search
 - **Tavily Search** — Web search with AI answers
+- **Keenable Search** — Web search, no API key
 - **Excel Parser Pro** — Parse .xlsx/.xls for chat
 - **CSV Parser** — Parse CSV/TSV for chat
 - **Enhanced Web Parsing** — Parse web pages (browser / Firecrawl / Jina)
@@ -498,6 +499,7 @@ ChatRaw 拥有完整的**插件系统**以扩展功能：
 - **轻量 RAG 演示** — 知识库检索
 - **博查搜索** — Web / AI 搜索
 - **Tavily 搜索** — Web 搜索 + AI 答案
+- **Keenable 搜索** — Web 搜索，无需 API Key
 - **Excel 增强解析器** — 解析 .xlsx/.xls 供对话使用
 - **CSV 解析器** — 解析 CSV/TSV 供对话使用
 - **增强网页解析** — 解析网页（浏览器 / Firecrawl / Jina）

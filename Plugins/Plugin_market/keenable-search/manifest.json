@@ -1,0 +1,19 @@
+{
+  "id": "keenable-search",
+  "version": "1.0.0",
+  "name": {
+    "en": "Keenable Web Search",
+    "zh": "Keenable 联网搜索"
+  },
+  "description": {
+    "en": "Web search with no API key, through Keenable's public endpoint. Queries are logged by Keenable.",
+    "zh": "无需 API Key 的网络搜索（Keenable 公共接口）。Keenable 会记录查询。"
+  },
+  "author": "ChatRaw",
+  "homepage": "https://keenable.ai",
+  "icon": "icon.svg",
+  "main": "main.js",
+  "type": "search_provider",
+  "hooks": ["before_send", "custom_settings"],
+  "customSettings": true
+}
